@@ -1,0 +1,36 @@
+# oc get operatorhub cluster -o yaml
+# 2026-12-01T10:42:32
+
+apiVersion: config.openshift.io/v1
+kind: OperatorHub
+metadata:
+  annotations:
+    capability.openshift.io/name: marketplace
+    include.release.openshift.io/hypershift: "true"
+    include.release.openshift.io/ibm-cloud-managed: "true"
+    include.release.openshift.io/self-managed-high-availability: "true"
+    include.release.openshift.io/single-node-developer: "true"
+    release.openshift.io/create-only: "true"
+  creationTimestamp: "2026-11-01T03:49:36Z"
+  generation: 1
+  name: cluster
+  ownerReferences:
+  - apiVersion: config.openshift.io/v1
+    kind: ClusterVersion
+    name: version
+    uid: ddfc6f9a-a763-4a67-a25f-e1c2a68ca08f
+  resourceVersion: "43800"
+  uid: 66b5fb64-546b-4fdc-969f-d264c751b71a
+spec: {}
+status:
+  sources:
+  - disabled: false
+    name: redhat-operators
+    status: Success
+  - disabled: false
+    name: certified-operators
+    status: Success
+  - disabled: false
+    name: community-operators
+    status: Success
+

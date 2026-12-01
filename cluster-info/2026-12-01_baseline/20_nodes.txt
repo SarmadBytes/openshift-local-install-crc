@@ -1,0 +1,6 @@
+# oc get nodes -o wide --show-labels
+# 2026-12-01T10:42:30
+
+NAME   STATUS   ROLES                         AGE   VERSION   INTERNAL-IP      EXTERNAL-IP   OS-IMAGE                                                     KERNEL-VERSION                          CONTAINER-RUNTIME                                              LABELS
+crc    Ready    control-plane,master,worker   30d   v1.36.5   192.168.126.11   <none>        Red Hat Enterprise Linux CoreOS 10.2.20261027-0 (Coughlan)   6.12.0-211.69.1.el10_2.x86_64 (amd64)   cri-o://1.36.6-202610221550.p2.g4f5848d.assembly.stream.el10   beta.kubernetes.io/arch=amd64,beta.kubernetes.io/os=linux,kubernetes.io/arch=amd64,kubernetes.io/hostname=crc,kubernetes.io/os=linux,node-role.kubernetes.io/control-plane=,node-role.kubernetes.io/master=,node-role.kubernetes.io/worker=,node.openshift.io/os_id=rhel,topology.hostpath.csi/node=crc
+

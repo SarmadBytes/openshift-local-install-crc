@@ -1,0 +1,182 @@
+# oc describe node crc
+# 2026-12-01T10:42:30
+
+Name:               crc
+Roles:              control-plane,master,worker
+Labels:             beta.kubernetes.io/arch=amd64
+                    beta.kubernetes.io/os=linux
+                    kubernetes.io/arch=amd64
+                    kubernetes.io/hostname=crc
+                    kubernetes.io/os=linux
+                    node-role.kubernetes.io/control-plane=
+                    node-role.kubernetes.io/master=
+                    node-role.kubernetes.io/worker=
+                    node.openshift.io/os_id=rhel
+                    topology.hostpath.csi/node=crc
+Annotations:        csi.volume.kubernetes.io/nodeid: {"kubevirt.io.hostpath-provisioner":"crc"}
+                    k8s.ovn.org/host-cidrs: ["192.168.126.11/24","192.168.127.2/24"]
+                    k8s.ovn.org/l3-gateway-config:
+                      {"default":{"mode":"shared","bridge-id":"br-ex","interface-id":"br-ex_crc","mac-address":"5a:94:ef:e4:0c:ee","ip-addresses":["192.168.127....
+                    k8s.ovn.org/layer2-topology-version: 2.0
+                    k8s.ovn.org/node-chassis-id: de09450f-a6b9-441b-bb60-e14256db916c
+                    k8s.ovn.org/node-encap-ips: ["192.168.126.11"]
+                    k8s.ovn.org/node-id: 2
+                    k8s.ovn.org/node-masquerade-subnet: {"ipv4":"169.254.0.0/17","ipv6":"fd69::/112"}
+                    k8s.ovn.org/node-primary-ifaddr: {"ipv4":"192.168.127.2/24"}
+                    k8s.ovn.org/node-subnets: {"default":["10.217.0.0/23"]}
+                    k8s.ovn.org/node-transit-switch-port-ifaddr: {"ipv4":"100.88.0.2/16"}
+                    machineconfiguration.openshift.io/controlPlaneTopology: SingleReplica
+                    machineconfiguration.openshift.io/currentConfig: rendered-master-5b2a5c5762a497bb5f5c4849d2b198e6
+                    machineconfiguration.openshift.io/desiredConfig: rendered-master-5b2a5c5762a497bb5f5c4849d2b198e6
+                    machineconfiguration.openshift.io/desiredDrain: uncordon-rendered-master-5b2a5c5762a497bb5f5c4849d2b198e6
+                    machineconfiguration.openshift.io/firstPivotConfig: rendered-master-bdde6357e0a5962b690e392d04a514bb
+                    machineconfiguration.openshift.io/lastAppliedDrain: uncordon-rendered-master-5b2a5c5762a497bb5f5c4849d2b198e6
+                    machineconfiguration.openshift.io/lastObservedServerCAAnnotation: false
+                    machineconfiguration.openshift.io/lastSyncedControllerConfigResourceVersion: 45381
+                    machineconfiguration.openshift.io/post-config-action: 
+                    machineconfiguration.openshift.io/reason: 
+                    machineconfiguration.openshift.io/state: Done
+                    volumes.kubernetes.io/controller-managed-attach-detach: true
+CreationTimestamp:  Sun, 01 Nov 2026 08:54:36 +0500
+Taints:             <none>
+Unschedulable:      false
+Lease:
+  HolderIdentity:  crc
+  AcquireTime:     <unset>
+  RenewTime:       Tue, 01 Dec 2026 10:42:24 +0500
+Conditions:
+  Type             Status  LastHeartbeatTime                 LastTransitionTime                Reason                       Message
+  ----             ------  -----------------                 ------------------                ------                       -------
+  MemoryPressure   False   Tue, 01 Dec 2026 10:38:10 +0500   Tue, 01 Dec 2026 10:28:28 +0500   KubeletHasSufficientMemory   kubelet has sufficient memory available
+  DiskPressure     False   Tue, 01 Dec 2026 10:38:10 +0500   Tue, 01 Dec 2026 10:28:28 +0500   KubeletHasNoDiskPressure     kubelet has no disk pressure
+  PIDPressure      False   Tue, 01 Dec 2026 10:38:10 +0500   Tue, 01 Dec 2026 10:28:28 +0500   KubeletHasSufficientPID      kubelet has sufficient PID available
+  Ready            True    Tue, 01 Dec 2026 10:38:10 +0500   Tue, 01 Dec 2026 10:28:31 +0500   KubeletReady                 kubelet is posting ready status
+Addresses:
+  InternalIP:  192.168.126.11
+  Hostname:    crc
+Capacity:
+  cpu:                4
+  ephemeral-storage:  31914988Ki
+  hugepages-1Gi:      0
+  hugepages-2Mi:      0
+  memory:             10688328Ki
+  pods:               250
+Allocatable:
+  cpu:                3800m
+  ephemeral-storage:  29045851293
+  hugepages-1Gi:      0
+  hugepages-2Mi:      0
+  memory:             10227528Ki
+  pods:               250
+System Info:
+  Machine ID:                                       8b764d50e6dd4e139094fdf98afc0618
+  System UUID:                                      4f90f50c-c316-4d69-afc7-db154bbf7be6
+  Boot ID:                                          7063907b-012d-439f-a616-2f514f467905
+  Kernel Version:                                   6.12.0-211.69.1.el10_2.x86_64
+  OS Image:                                         Red Hat Enterprise Linux CoreOS 10.2.20261027-0 (Coughlan)
+  Operating System:                                 linux
+  Architecture:                                     amd64
+  Container Runtime Version:                        cri-o://1.36.6-202610221550.p2.g4f5848d.assembly.stream.el10
+  Kubelet Version:                                  v1.36.5
+Non-terminated Pods:                                (67 in total)
+  Namespace                                         Name                                                       CPU Requests  CPU Limits  Memory Requests  Memory Limits  Age
+  ---------                                         ----                                                       ------------  ----------  ---------------  -------------  ---
+  hostpath-provisioner                              csi-hostpathplugin-mbhjh                                   0 (0%)        0 (0%)      0 (0%)           0 (0%)         13m
+  openshift-apiserver-operator                      openshift-apiserver-operator-65c69ffb85-p5k48              10m (0%)      0 (0%)      50Mi (0%)        0 (0%)         14m
+  openshift-apiserver                               apiserver-66475fbbcc-dxxn5                                 110m (2%)     0 (0%)      250Mi (2%)       0 (0%)         14m
+  openshift-authentication-operator                 authentication-operator-7c66786747-djx9v                   20m (0%)      0 (0%)      200Mi (2%)       0 (0%)         14m
+  openshift-authentication                          oauth-openshift-b5754769b-2bch2                            10m (0%)      0 (0%)      50Mi (0%)        0 (0%)         13m
+  openshift-cluster-machine-approver                machine-approver-58968dc7cb-gvk7l                          10m (0%)      0 (0%)      50Mi (0%)        0 (0%)         14m
+  openshift-cluster-samples-operator                cluster-samples-operator-b9df97f8f-5bwv5                   20m (0%)      0 (0%)      100Mi (1%)       0 (0%)         14m
+  openshift-cluster-version                         cluster-version-operator-7d495bbc95-cdqw9                  20m (0%)      0 (0%)      50Mi (0%)        0 (0%)         14m
+  openshift-config-operator                         openshift-config-operator-749667c458-x2jwm                 10m (0%)      0 (0%)      50Mi (0%)        0 (0%)         14m
+  openshift-console-operator                        console-operator-b96f99c6b-shs4w                           10m (0%)      0 (0%)      100Mi (1%)       0 (0%)         14m
+  openshift-console                                 console-5758bfdff6-bvtwz                                   10m (0%)      0 (0%)      100Mi (1%)       0 (0%)         13m
+  openshift-console                                 downloads-788cf488b-n5cq4                                  10m (0%)      0 (0%)      50Mi (0%)        0 (0%)         14m
+  openshift-controller-manager-operator             openshift-controller-manager-operator-5b68dd468c-56hd2     10m (0%)      0 (0%)      50Mi (0%)        0 (0%)         14m
+  openshift-controller-manager                      controller-manager-dfd58cdb4-krhnh                         100m (2%)     0 (0%)      100Mi (1%)       0 (0%)         13m
+  openshift-dns-operator                            dns-operator-5565fc568f-7qs9m                              10m (0%)      0 (0%)      29Mi (0%)        0 (0%)         14m
+  openshift-dns                                     dns-default-gk4xx                                          60m (1%)      0 (0%)      110Mi (1%)       0 (0%)         13m
+  openshift-dns                                     node-resolver-qvdw6                                        5m (0%)       0 (0%)      21Mi (0%)        0 (0%)         14m
+  openshift-etcd-operator                           etcd-operator-74d4bf6fd9-q8t6r                             10m (0%)      0 (0%)      50Mi (0%)        0 (0%)         14m
+  openshift-etcd                                    etcd-crc                                                   370m (9%)     0 (0%)      960Mi (9%)       0 (0%)         14m
+  openshift-image-registry                          cluster-image-registry-operator-6cc99595f9-2rvzp           10m (0%)      0 (0%)      50Mi (0%)        0 (0%)         14m
+  openshift-image-registry                          image-registry-746bb59fbd-czr8m                            100m (2%)     0 (0%)      256Mi (2%)       0 (0%)         13m
+  openshift-image-registry                          node-ca-srjsr                                              10m (0%)      0 (0%)      10Mi (0%)        0 (0%)         14m
+  openshift-ingress-canary                          ingress-canary-k7wfh                                       10m (0%)      0 (0%)      20Mi (0%)        0 (0%)         13m
+  openshift-ingress-operator                        ingress-operator-57f888bb68-5l2dc                          10m (0%)      0 (0%)      56Mi (0%)        0 (0%)         14m
+  openshift-ingress                                 router-default-6cd8955b74-qqmbl                            125m (3%)     0 (0%)      320Mi (3%)       0 (0%)         14m
+  openshift-ingress                                 routes-controller-66576db44-q8c59                          0 (0%)        0 (0%)      0 (0%)           0 (0%)         14m
+  openshift-kube-apiserver-operator                 kube-apiserver-operator-5f96d9577d-v8bg2                   10m (0%)      0 (0%)      50Mi (0%)        0 (0%)         14m
+  openshift-kube-apiserver                          kube-apiserver-crc                                         290m (7%)     0 (0%)      1224Mi (12%)     0 (0%)         14m
+  openshift-kube-controller-manager-operator        kube-controller-manager-operator-c9cc89f45-xnxk2           10m (0%)      0 (0%)      50Mi (0%)        0 (0%)         14m
+  openshift-kube-controller-manager                 kube-controller-manager-crc                                80m (2%)      0 (0%)      500Mi (5%)       0 (0%)         14m
+  openshift-kube-scheduler-operator                 openshift-kube-scheduler-operator-794857bcf9-9sbzn         10m (0%)      0 (0%)      50Mi (0%)        0 (0%)         14m
+  openshift-kube-scheduler                          openshift-kube-scheduler-crc                               25m (0%)      0 (0%)      150Mi (1%)       0 (0%)         14m
+  openshift-kube-storage-version-migrator-operator  kube-storage-version-migrator-operator-6545c97c5b-2jz58    10m (0%)      0 (0%)      50Mi (0%)        0 (0%)         14m
+  openshift-kube-storage-version-migrator           migrator-586dbd6887-r4tc2                                  10m (0%)      0 (0%)      200Mi (2%)       0 (0%)         14m
+  openshift-machine-api                             control-plane-machine-set-operator-854db5d975-5vwvc        10m (0%)      0 (0%)      50Mi (0%)        0 (0%)         14m
+  openshift-machine-api                             machine-api-operator-76d448d6c9-7dqsj                      10m (0%)      0 (0%)      50Mi (0%)        0 (0%)         14m
+  openshift-machine-config-operator                 kube-rbac-proxy-crio-crc                                   20m (0%)      0 (0%)      50Mi (0%)        0 (0%)         14m
+  openshift-machine-config-operator                 machine-config-controller-56f887c66d-28kpx                 40m (1%)      0 (0%)      100Mi (1%)       0 (0%)         14m
+  openshift-machine-config-operator                 machine-config-daemon-lmsgt                                40m (1%)      0 (0%)      100Mi (1%)       0 (0%)         14m
+  openshift-machine-config-operator                 machine-config-operator-5b47bb5fbb-bt9dt                   20m (0%)      0 (0%)      50Mi (0%)        0 (0%)         14m
+  openshift-machine-config-operator                 machine-config-server-clwbh                                20m (0%)      0 (0%)      50Mi (0%)        0 (0%)         13m
+  openshift-marketplace                             certified-operators-5lmvx                                  10m (0%)      0 (0%)      40Mi (0%)        0 (0%)         13m
+  openshift-marketplace                             certified-operators-xm2bl                                  10m (0%)      0 (0%)      40Mi (0%)        0 (0%)         13m
+  openshift-marketplace                             community-operators-4g7hm                                  10m (0%)      0 (0%)      120Mi (1%)       0 (0%)         13m
+  openshift-marketplace                             community-operators-7mbr8                                  10m (0%)      0 (0%)      120Mi (1%)       0 (0%)         13m
+  openshift-marketplace                             marketplace-operator-85ff66c544-89bwh                      1m (0%)       0 (0%)      5Mi (0%)         0 (0%)         14m
+  openshift-marketplace                             redhat-operators-95rzc                                     10m (0%)      0 (0%)      30Mi (0%)        0 (0%)         13m
+  openshift-multus                                  multus-additional-cni-plugins-4btt6                        10m (0%)      0 (0%)      10Mi (0%)        0 (0%)         14m
+  openshift-multus                                  multus-admission-controller-79bb7b5944-lwfr2               20m (0%)      0 (0%)      70Mi (0%)        0 (0%)         14m
+  openshift-multus                                  multus-pvp5t                                               10m (0%)      0 (0%)      65Mi (0%)        0 (0%)         14m
+  openshift-multus                                  network-metrics-daemon-zwvlw                               20m (0%)      0 (0%)      120Mi (1%)       0 (0%)         14m
+  openshift-network-console                         networking-console-plugin-78ff76d8f4-scvxf                 10m (0%)      0 (0%)      50Mi (0%)        0 (0%)         30d
+  openshift-network-diagnostics                     network-check-source-854f889d56-sjqhz                      10m (0%)      0 (0%)      40Mi (0%)        0 (0%)         30d
+  openshift-network-diagnostics                     network-check-target-mmhcx                                 10m (0%)      0 (0%)      15Mi (0%)        0 (0%)         30d
+  openshift-network-node-identity                   network-node-identity-wdjf4                                20m (0%)      0 (0%)      100Mi (1%)       0 (0%)         30d
+  openshift-network-operator                        iptables-alerter-fqnpp                                     10m (0%)      10m (0%)    65Mi (0%)        0 (0%)         30d
+  openshift-network-operator                        network-operator-6769749899-6vgmp                          10m (0%)      0 (0%)      50Mi (0%)        0 (0%)         30d
+  openshift-oauth-apiserver                         apiserver-67b689d4d4-v5nph                                 150m (3%)     0 (0%)      200Mi (2%)       0 (0%)         14m
+  openshift-operator-lifecycle-manager              catalog-operator-58fb495465-9nx8w                          10m (0%)      0 (0%)      80Mi (0%)        0 (0%)         14m
+  openshift-operator-lifecycle-manager              olm-operator-767fc5f45d-6vnf7                              10m (0%)      0 (0%)      160Mi (1%)       0 (0%)         14m
+  openshift-operator-lifecycle-manager              package-server-manager-7665c6694f-2tbc7                    10m (0%)      0 (0%)      10Mi (0%)        0 (0%)         14m
+  openshift-operator-lifecycle-manager              packageserver-654549cfcb-flg69                             10m (0%)      0 (0%)      50Mi (0%)        0 (0%)         14m
+  openshift-ovn-kubernetes                          ovnkube-control-plane-d654848c8-wsjnh                      20m (0%)      0 (0%)      320Mi (3%)       0 (0%)         14m
+  openshift-ovn-kubernetes                          ovnkube-node-ljpgh                                         120m (3%)     0 (0%)      1630Mi (16%)     0 (0%)         14m
+  openshift-route-controller-manager                route-controller-manager-8d568dcb4-sfgkt                   100m (2%)     0 (0%)      100Mi (1%)       0 (0%)         13m
+  openshift-service-ca-operator                     service-ca-operator-6d6699b8cb-8tlqc                       10m (0%)      0 (0%)      80Mi (0%)        0 (0%)         14m
+  openshift-service-ca                              service-ca-7f7dcd5c99-lgclm                                10m (0%)      0 (0%)      120Mi (1%)       0 (0%)         14m
+Allocated resources:
+  (Total limits may be over 100 percent, i.e., overcommitted.)
+  Resource           Requests      Limits
+  --------           --------      ------
+  cpu                2306m (60%)   10m (0%)
+  memory             9496Mi (95%)  0 (0%)
+  ephemeral-storage  0 (0%)        0 (0%)
+  hugepages-1Gi      0 (0%)        0 (0%)
+  hugepages-2Mi      0 (0%)        0 (0%)
+Events:
+  Type     Reason                Age                From               Message
+  ----     ------                ----               ----               -------
+  Normal   RegisteredNode        30d                node-controller    Node crc event: Registered Node crc in Controller
+  Warning  ErrorReconcilingNode  30d (x7 over 30d)  ovnk-controlplane  [k8s.ovn.org/node-chassis-id annotation not found for node crc, error getting gateway config for node crc: k8s.ovn.org/l3-gateway-config annotation not found for node "crc", failed to update chassis to local for local node crc, error: failed to parse node chassis-id for node - crc, error: k8s.ovn.org/node-chassis-id annotation not found for node crc]
+  Normal   RegisteredNode        30d                node-controller    Node crc event: Registered Node crc in Controller
+  Normal   RegisteredNode        30d                node-controller    Node crc event: Registered Node crc in Controller
+  Normal   RegisteredNode        30d                node-controller    Node crc event: Registered Node crc in Controller
+  Normal   RegisteredNode        30d                node-controller    Node crc event: Registered Node crc in Controller
+  Normal   RegisteredNode        30d                node-controller    Node crc event: Registered Node crc in Controller
+  Normal   RegisteredNode        30d                node-controller    Node crc event: Registered Node crc in Controller
+  Normal   RegisteredNode        29d                node-controller    Node crc event: Registered Node crc in Controller
+  Normal   RegisteredNode        29d                node-controller    Node crc event: Registered Node crc in Controller
+  Normal   RegisteredNode        29d                node-controller    Node crc event: Registered Node crc in Controller
+  Normal   RegisteredNode        29d                node-controller    Node crc event: Registered Node crc in Controller
+  Normal   RegisteredNode        29d                node-controller    Node crc event: Registered Node crc in Controller
+  Normal   RegisteredNode        29d                node-controller    Node crc event: Registered Node crc in Controller
+  Normal   RegisteredNode        29d                node-controller    Node crc event: Registered Node crc in Controller
+  Normal   RegisteredNode        29d                node-controller    Node crc event: Registered Node crc in Controller
+  Normal   RegisteredNode        29d                node-controller    Node crc event: Registered Node crc in Controller
+  Normal   NodeNotReady          28d                node-controller    Node crc status is now: NodeNotReady
+  Normal   RegisteredNode        14m                node-controller    Node crc event: Registered Node crc in Controller
+

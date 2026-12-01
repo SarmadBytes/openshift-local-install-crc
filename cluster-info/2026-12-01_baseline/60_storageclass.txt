@@ -1,0 +1,6 @@
+# oc get sc -o wide
+# 2026-12-01T10:42:35
+
+NAME                                     PROVISIONER                        RECLAIMPOLICY   VOLUMEBINDINGMODE      ALLOWVOLUMEEXPANSION   AGE
+crc-csi-hostpath-provisioner (default)   kubevirt.io.hostpath-provisioner   Retain          WaitForFirstConsumer   false                  29d
+

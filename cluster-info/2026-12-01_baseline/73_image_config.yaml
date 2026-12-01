@@ -1,0 +1,29 @@
+# oc get image.config cluster -o yaml
+# 2026-12-01T10:42:36
+
+apiVersion: config.openshift.io/v1
+kind: Image
+metadata:
+  annotations:
+    include.release.openshift.io/ibm-cloud-managed: "true"
+    include.release.openshift.io/self-managed-high-availability: "true"
+    release.openshift.io/create-only: "true"
+  creationTimestamp: "2026-11-01T03:49:43Z"
+  generation: 2
+  name: cluster
+  ownerReferences:
+  - apiVersion: config.openshift.io/v1
+    kind: ClusterVersion
+    name: version
+    uid: ddfc6f9a-a763-4a67-a25f-e1c2a68ca08f
+  resourceVersion: "23634"
+  uid: ef2fcbf7-13d5-4b8d-9a99-594c95e04240
+spec:
+  additionalTrustedCA:
+    name: registry-certs
+status:
+  externalRegistryHostnames:
+  - default-route-openshift-image-registry.apps-crc.testing
+  imageStreamImportMode: Legacy
+  internalRegistryHostname: image-registry.openshift-image-registry.svc:5000
+

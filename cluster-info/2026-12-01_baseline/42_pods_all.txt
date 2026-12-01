@@ -1,0 +1,73 @@
+# oc get pods -A -o wide
+# 2026-12-01T10:42:32
+
+NAMESPACE                                          NAME                                                      READY   STATUS            RESTARTS       AGE   IP               NODE   NOMINATED NODE   READINESS GATES
+hostpath-provisioner                               csi-hostpathplugin-mbhjh                                  4/4     Running           0              14m   10.217.0.43      crc    <none>           <none>
+openshift-apiserver-operator                       openshift-apiserver-operator-65c69ffb85-p5k48             1/1     Running           0              14m   10.217.0.24      crc    <none>           <none>
+openshift-apiserver                                apiserver-66475fbbcc-dxxn5                                2/2     Running           0              14m   10.217.0.5       crc    <none>           <none>
+openshift-authentication-operator                  authentication-operator-7c66786747-djx9v                  1/1     Running           0              14m   10.217.0.20      crc    <none>           <none>
+openshift-authentication                           oauth-openshift-b5754769b-2bch2                           1/1     Running           0              13m   10.217.0.62      crc    <none>           <none>
+openshift-cluster-machine-approver                 machine-approver-58968dc7cb-gvk7l                         1/1     Running           0              14m   10.217.0.34      crc    <none>           <none>
+openshift-cluster-samples-operator                 cluster-samples-operator-b9df97f8f-5bwv5                  2/2     Running           0              14m   10.217.0.41      crc    <none>           <none>
+openshift-cluster-version                          cluster-version-operator-7d495bbc95-cdqw9                 1/1     Running           0              14m   192.168.126.11   crc    <none>           <none>
+openshift-config-operator                          openshift-config-operator-749667c458-x2jwm                1/1     Running           0              14m   10.217.0.13      crc    <none>           <none>
+openshift-console-operator                         console-operator-b96f99c6b-shs4w                          1/1     Running           0              14m   10.217.0.37      crc    <none>           <none>
+openshift-console                                  console-5758bfdff6-bvtwz                                  1/1     Running           0              13m   10.217.0.56      crc    <none>           <none>
+openshift-console                                  downloads-788cf488b-n5cq4                                 1/1     Running           0              14m   10.217.0.19      crc    <none>           <none>
+openshift-controller-manager-operator              openshift-controller-manager-operator-5b68dd468c-56hd2    1/1     Running           0              14m   10.217.0.14      crc    <none>           <none>
+openshift-controller-manager                       controller-manager-dfd58cdb4-krhnh                        1/1     Running           0              13m   10.217.0.61      crc    <none>           <none>
+openshift-dns-operator                             dns-operator-5565fc568f-7qs9m                             1/1     Running           0              14m   10.217.0.32      crc    <none>           <none>
+openshift-dns                                      dns-default-gk4xx                                         2/2     Running           0              14m   10.217.0.30      crc    <none>           <none>
+openshift-dns                                      node-resolver-qvdw6                                       1/1     Running           0              14m   192.168.126.11   crc    <none>           <none>
+openshift-etcd-operator                            etcd-operator-74d4bf6fd9-q8t6r                            1/1     Running           0              14m   10.217.0.18      crc    <none>           <none>
+openshift-etcd                                     etcd-crc                                                  5/5     Running           0              14m   192.168.126.11   crc    <none>           <none>
+openshift-image-registry                           cluster-image-registry-operator-6cc99595f9-2rvzp          1/1     Running           0              14m   10.217.0.10      crc    <none>           <none>
+openshift-image-registry                           image-registry-746bb59fbd-czr8m                           1/1     Running           0              13m   10.217.0.57      crc    <none>           <none>
+openshift-image-registry                           node-ca-srjsr                                             1/1     Running           0              14m   192.168.126.11   crc    <none>           <none>
+openshift-ingress-canary                           ingress-canary-k7wfh                                      1/1     Running           0              14m   10.217.0.44      crc    <none>           <none>
+openshift-ingress-operator                         ingress-operator-57f888bb68-5l2dc                         1/1     Running           0              14m   10.217.0.29      crc    <none>           <none>
+openshift-ingress                                  router-default-6cd8955b74-qqmbl                           2/2     Running           0              14m   192.168.126.11   crc    <none>           <none>
+openshift-ingress                                  routes-controller-66576db44-q8c59                         1/1     Running           0              14m   10.217.0.36      crc    <none>           <none>
+openshift-kube-apiserver-operator                  kube-apiserver-operator-5f96d9577d-v8bg2                  1/1     Running           0              14m   10.217.0.15      crc    <none>           <none>
+openshift-kube-apiserver                           kube-apiserver-crc                                        5/5     Running           2 (14m ago)    14m   192.168.126.11   crc    <none>           <none>
+openshift-kube-controller-manager-operator         kube-controller-manager-operator-c9cc89f45-xnxk2          1/1     Running           0              14m   10.217.0.17      crc    <none>           <none>
+openshift-kube-controller-manager                  kube-controller-manager-crc                               4/4     Running           0              14m   192.168.126.11   crc    <none>           <none>
+openshift-kube-controller-manager                  revision-pruner-7-crc                                     0/1     Completed         0              13m   10.217.0.47      crc    <none>           <none>
+openshift-kube-scheduler-operator                  openshift-kube-scheduler-operator-794857bcf9-9sbzn        1/1     Running           0              14m   10.217.0.22      crc    <none>           <none>
+openshift-kube-scheduler                           openshift-kube-scheduler-crc                              3/3     Running           0              14m   192.168.126.11   crc    <none>           <none>
+openshift-kube-storage-version-migrator-operator   kube-storage-version-migrator-operator-6545c97c5b-2jz58   1/1     Running           0              14m   10.217.0.26      crc    <none>           <none>
+openshift-kube-storage-version-migrator            migrator-586dbd6887-r4tc2                                 1/1     Running           0              14m   10.217.0.27      crc    <none>           <none>
+openshift-machine-api                              control-plane-machine-set-operator-854db5d975-5vwvc       1/1     Running           0              14m   10.217.0.45      crc    <none>           <none>
+openshift-machine-api                              machine-api-operator-76d448d6c9-7dqsj                     1/1     Running           0              14m   10.217.0.7       crc    <none>           <none>
+openshift-machine-config-operator                  kube-rbac-proxy-crio-crc                                  1/1     Running           0              14m   192.168.126.11   crc    <none>           <none>
+openshift-machine-config-operator                  machine-config-controller-56f887c66d-28kpx                2/2     Running           0              14m   10.217.0.33      crc    <none>           <none>
+openshift-machine-config-operator                  machine-config-daemon-lmsgt                               2/2     Running           0              14m   192.168.126.11   crc    <none>           <none>
+openshift-machine-config-operator                  machine-config-operator-5b47bb5fbb-bt9dt                  1/1     Running           0              14m   10.217.0.42      crc    <none>           <none>
+openshift-machine-config-operator                  machine-config-server-clwbh                               1/1     Running           0              14m   192.168.126.11   crc    <none>           <none>
+openshift-marketplace                              certified-operators-5lmvx                                 0/1     Running           0              13m   10.217.0.50      crc    <none>           <none>
+openshift-marketplace                              certified-operators-xm2bl                                 0/1     PodInitializing   0              13m   10.217.0.48      crc    <none>           <none>
+openshift-marketplace                              community-operators-4g7hm                                 0/1     PodInitializing   0              13m   10.217.0.53      crc    <none>           <none>
+openshift-marketplace                              community-operators-7mbr8                                 1/1     Running           0              13m   10.217.0.52      crc    <none>           <none>
+openshift-marketplace                              marketplace-operator-85ff66c544-89bwh                     1/1     Running           0              14m   10.217.0.28      crc    <none>           <none>
+openshift-marketplace                              redhat-operators-95rzc                                    1/1     Running           0              13m   10.217.0.49      crc    <none>           <none>
+openshift-multus                                   multus-additional-cni-plugins-4btt6                       1/1     Running           0              14m   192.168.126.11   crc    <none>           <none>
+openshift-multus                                   multus-admission-controller-79bb7b5944-lwfr2              2/2     Running           0              14m   10.217.0.11      crc    <none>           <none>
+openshift-multus                                   multus-pvp5t                                              1/1     Running           0              14m   192.168.126.11   crc    <none>           <none>
+openshift-multus                                   network-metrics-daemon-zwvlw                              2/2     Running           0              14m   10.217.0.4       crc    <none>           <none>
+openshift-network-console                          networking-console-plugin-78ff76d8f4-scvxf                1/1     Running           4              30d   10.217.0.40      crc    <none>           <none>
+openshift-network-diagnostics                      network-check-source-854f889d56-sjqhz                     1/1     Running           4              30d   10.217.0.39      crc    <none>           <none>
+openshift-network-diagnostics                      network-check-target-mmhcx                                1/1     Running           4              30d   10.217.0.3       crc    <none>           <none>
+openshift-network-node-identity                    network-node-identity-wdjf4                               2/2     Running           10 (30d ago)   30d   192.168.126.11   crc    <none>           <none>
+openshift-network-operator                         iptables-alerter-fqnpp                                    1/1     Running           4              30d   192.168.126.11   crc    <none>           <none>
+openshift-network-operator                         network-operator-6769749899-6vgmp                         1/1     Running           10 (30d ago)   30d   192.168.126.11   crc    <none>           <none>
+openshift-oauth-apiserver                          apiserver-67b689d4d4-v5nph                                1/1     Running           0              14m   10.217.0.8       crc    <none>           <none>
+openshift-operator-lifecycle-manager               catalog-operator-58fb495465-9nx8w                         1/1     Running           0              14m   10.217.0.16      crc    <none>           <none>
+openshift-operator-lifecycle-manager               olm-operator-767fc5f45d-6vnf7                             1/1     Running           0              14m   10.217.0.31      crc    <none>           <none>
+openshift-operator-lifecycle-manager               package-server-manager-7665c6694f-2tbc7                   1/1     Running           0              14m   10.217.0.38      crc    <none>           <none>
+openshift-operator-lifecycle-manager               packageserver-654549cfcb-flg69                            1/1     Running           0              14m   10.217.0.46      crc    <none>           <none>
+openshift-ovn-kubernetes                           ovnkube-control-plane-d654848c8-wsjnh                     2/2     Running           0              14m   192.168.126.11   crc    <none>           <none>
+openshift-ovn-kubernetes                           ovnkube-node-ljpgh                                        8/8     Running           0              14m   192.168.126.11   crc    <none>           <none>
+openshift-route-controller-manager                 route-controller-manager-8d568dcb4-sfgkt                  1/1     Running           0              13m   10.217.0.60      crc    <none>           <none>
+openshift-service-ca-operator                      service-ca-operator-6d6699b8cb-8tlqc                      1/1     Running           0              14m   10.217.0.21      crc    <none>           <none>
+openshift-service-ca                               service-ca-7f7dcd5c99-lgclm                               1/1     Running           0              14m   10.217.0.9       crc    <none>           <none>
+

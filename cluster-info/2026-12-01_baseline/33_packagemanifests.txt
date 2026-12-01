@@ -1,0 +1,417 @@
+# oc get packagemanifests -n openshift-marketplace
+# 2026-12-01T10:42:31
+
+NAME                                             CATALOG               AGE
+kubevirt-hyperconverged                          Red Hat Operators     30d
+logic-operator                                   Red Hat Operators     30d
+sandboxed-containers-operator                    Red Hat Operators     30d
+codeflare-operator                               Community Operators   30d
+ibm-spectrum-scale-csi-operator                  Community Operators   30d
+flux                                             Community Operators   30d
+tang-operator                                    Red Hat Operators     30d
+submariner                                       Red Hat Operators     30d
+klusterlet                                       Community Operators   30d
+odf-csi-addons-operator                          Red Hat Operators     30d
+tls-compliance-operator                          Community Operators   30d
+silicom-sts-operator                             Community Operators   30d
+ack-backup-controller                            Community Operators   30d
+varnish-operator                                 Community Operators   30d
+support-log-gather-operator                      Red Hat Operators     30d
+odf-prometheus-operator                          Red Hat Operators     30d
+amq-broker-rhel9                                 Red Hat Operators     30d
+ahv-to-ove-operator                              Community Operators   30d
+ack-apigatewayv2-controller                      Community Operators   30d
+ack-sns-controller                               Community Operators   30d
+ack-iam-controller                               Community Operators   30d
+loki-helm-operator                               Community Operators   30d
+logic-operator-rhel8                             Red Hat Operators     30d
+ack-dms-controller                               Community Operators   30d
+yaks                                             Community Operators   30d
+ack-prometheusservice-controller                 Community Operators   30d
+trident-operator                                 Community Operators   30d
+etcd                                             Community Operators   30d
+redkey-operator                                  Community Operators   30d
+argocd-operator                                  Community Operators   30d
+skupper-netobs-operator                          Red Hat Operators     30d
+ptp-operator                                     Red Hat Operators     30d
+cephcsi-operator                                 Red Hat Operators     30d
+eap                                              Red Hat Operators     30d
+self-node-remediation                            Community Operators   30d
+ack-opensearchservice-controller                 Community Operators   30d
+eclipse-che                                      Community Operators   30d
+l5-operator                                      Community Operators   30d
+cluster-kube-descheduler-operator                Red Hat Operators     30d
+ocs-client-operator                              Red Hat Operators     30d
+ack-elbv2-controller                             Community Operators   30d
+cert-utils-operator                              Community Operators   30d
+node-discovery-operator                          Community Operators   30d
+skupper-operator                                 Community Operators   30d
+strimzi-kafka-operator                           Community Operators   30d
+windows-machine-config-operator                  Red Hat Operators     30d
+businessautomation-operator                      Red Hat Operators     30d
+ack-organizations-controller                     Community Operators   30d
+tidb-operator                                    Community Operators   30d
+kogito-operator                                  Community Operators   30d
+cli-manager                                      Red Hat Operators     30d
+container-security-operator                      Red Hat Operators     30d
+pubsubplus-eventbroker-operator                  Community Operators   30d
+apicurio-api-controller                          Community Operators   30d
+mercury-operator                                 Community Operators   30d
+ack-s3files-controller                           Community Operators   30d
+limitador-operator                               Community Operators   30d
+analytics-operator                               Community Operators   30d
+group-sync-operator                              Community Operators   30d
+datagrid                                         Red Hat Operators     30d
+ack-cloudwatchlogs-controller                    Community Operators   30d
+ndmspc-operator                                  Community Operators   30d
+pcc-operator                                     Community Operators   30d
+ipfs-operator                                    Community Operators   30d
+ocs-tls-profiles                                 Red Hat Operators     30d
+3scale-operator                                  Red Hat Operators     30d
+amq7-interconnect-operator                       Red Hat Operators     30d
+amq-streams                                      Red Hat Operators     30d
+hyperfoil-bundle                                 Community Operators   30d
+ack-sagemaker-controller                         Community Operators   30d
+k8gb                                             Community Operators   30d
+openshift-pipelines-operator-rh                  Red Hat Operators     30d
+odoo-operator                                    Community Operators   30d
+mariadb-operator                                 Community Operators   30d
+bpfman-operator                                  Community Operators   30d
+quay-bridge-operator                             Red Hat Operators     30d
+proactive-node-scaling-operator                  Community Operators   30d
+openshift-secondary-scheduler-operator           Red Hat Operators     30d
+jws-operator                                     Red Hat Operators     30d
+aws-load-balancer-operator                       Red Hat Operators     30d
+odr-cluster-operator                             Red Hat Operators     30d
+logicmonitor-openshift-operator                  Community Operators   30d
+ack-emrserverless-controller                     Community Operators   30d
+windup-operator                                  Community Operators   30d
+ack-fsx-controller                               Community Operators   30d
+odf-external-snapshotter-operator                Red Hat Operators     30d
+ack-rds-controller                               Community Operators   30d
+file-integrity-console-plugin                    Community Operators   30d
+ack-s3-controller                                Community Operators   30d
+socmmd                                           Community Operators   30d
+namespace-configuration-operator                 Community Operators   30d
+ucs-ci-solutions-operator                        Community Operators   30d
+sap-data-intelligence-observer-operator          Community Operators   30d
+lifecycle-agent                                  Red Hat Operators     30d
+ack-autoscaling-controller                       Community Operators   30d
+tempo-operator                                   Community Operators   30d
+move2kube-operator                               Community Operators   30d
+clusterresourceoverride                          Red Hat Operators     30d
+devworkspace-operator                            Red Hat Operators     30d
+ack-mq-controller                                Community Operators   30d
+ack-kafka-controller                             Community Operators   30d
+ack-quicksight-controller                        Community Operators   30d
+ack-emrcontainers-controller                     Community Operators   30d
+ack-acmpca-controller                            Community Operators   30d
+deployment-validation-operator                   Community Operators   30d
+ndb-operator                                     Community Operators   30d
+apicast-community-operator                       Community Operators   30d
+spark-helm-operator                              Community Operators   30d
+ack-applicationautoscaling-controller            Community Operators   30d
+keycloak-permissions-operator                    Community Operators   30d
+vault-config-operator                            Community Operators   30d
+lib-bucket-provisioner                           Community Operators   30d
+deployment-validation-operator                   Red Hat Operators     30d
+ingress-node-firewall                            Red Hat Operators     30d
+rook-ceph-operator                               Red Hat Operators     30d
+gatekeeper-operator-product                      Red Hat Operators     30d
+ack-mwaaserverless-controller                    Community Operators   30d
+ack-s3vectors-controller                         Community Operators   30d
+github-arc-operator                              Community Operators   30d
+sonar-operator                                   Community Operators   30d
+loki-operator                                    Red Hat Operators     30d
+cluster-observability-operator                   Red Hat Operators     30d
+policy-controller-operator                       Red Hat Operators     30d
+ack-eventbridge-controller                       Community Operators   30d
+patterns-operator                                Community Operators   30d
+ack-firehose-controller                          Community Operators   30d
+community-kubevirt-hyperconverged                Community Operators   30d
+global-load-balancer-operator                    Community Operators   30d
+smb-csi-driver-operator                          Red Hat Operators     30d
+topology-aware-lifecycle-manager                 Red Hat Operators     30d
+rhacs-operator                                   Red Hat Operators     30d
+ack-networkfirewall-controller                   Community Operators   30d
+ack-s3control-controller                         Community Operators   30d
+shellwarden-operator                             Community Operators   30d
+oadp-operator                                    Community Operators   30d
+pulp-operator                                    Community Operators   30d
+pf-status-relay-operator                         Red Hat Operators     30d
+o-cloud-manager                                  Red Hat Operators     30d
+ack-ecrpublic-controller                         Community Operators   30d
+grafana-operator                                 Community Operators   30d
+nsm-operator                                     Community Operators   30d
+rhcl-operator                                    Red Hat Operators     30d
+rhsso-operator                                   Red Hat Operators     30d
+amq-streams-console                              Red Hat Operators     30d
+frappe-operator                                  Community Operators   30d
+devopsinabox                                     Community Operators   30d
+hawtio-operator                                  Community Operators   30d
+assisted-service-operator                        Community Operators   30d
+ember-csi-community-operator                     Community Operators   30d
+ocs-operator                                     Red Hat Operators     30d
+kernel-module-management-hub                     Red Hat Operators     30d
+ack-eks-controller                               Community Operators   30d
+ack-ses-controller                               Community Operators   30d
+kiali-ossm                                       Red Hat Operators     30d
+sriov-network-operator                           Red Hat Operators     30d
+nfs-provisioner-operator                         Community Operators   30d
+ripsaw                                           Community Operators   30d
+node-maintenance-operator                        Red Hat Operators     30d
+cincinnati-operator                              Red Hat Operators     30d
+machine-deletion-remediation                     Red Hat Operators     30d
+quay-operator                                    Red Hat Operators     30d
+ack-pipes-controller                             Community Operators   30d
+sosreport-operator                               Community Operators   30d
+odf-multicluster-orchestrator                    Red Hat Operators     30d
+metallb-operator                                 Red Hat Operators     30d
+amq-streams-proxy                                Red Hat Operators     30d
+nlp-server                                       Community Operators   30d
+ack-dynamodb-controller                          Community Operators   30d
+korrel8r                                         Community Operators   30d
+sap-commerce-operator                            Community Operators   30d
+ack-lambda-controller                            Community Operators   30d
+ack-bedrock-controller                           Community Operators   30d
+ack-glue-controller                              Community Operators   30d
+ack-lambdamicrovms-controller                    Community Operators   30d
+ruptura-operator                                 Community Operators   30d
+keda                                             Community Operators   30d
+openebs                                          Community Operators   30d
+multicluster-operators-subscription              Community Operators   30d
+annotationlab                                    Community Operators   30d
+lvms-operator                                    Red Hat Operators     30d
+apicurio-registry-3                              Red Hat Operators     30d
+mta-operator                                     Red Hat Operators     30d
+amq-broker-rhel8                                 Red Hat Operators     30d
+community-windows-machine-config-operator        Community Operators   30d
+customized-user-remediation                      Community Operators   30d
+ack-kms-controller                               Community Operators   30d
+lbconfig-operator                                Community Operators   30d
+cluster-logging                                  Red Hat Operators     30d
+ack-ram-controller                               Community Operators   30d
+ack-cloudtrail-controller                        Community Operators   30d
+trustify-operator                                Community Operators   30d
+fossul-operator                                  Community Operators   30d
+apimatic-kubernetes-operator                     Community Operators   30d
+dbaas-operator                                   Community Operators   30d
+universal-crossplane                             Community Operators   30d
+web-terminal                                     Red Hat Operators     30d
+node-healthcheck-operator                        Red Hat Operators     30d
+attune                                           Community Operators   30d
+ack-keyspaces-controller                         Community Operators   30d
+service-binding-operator                         Community Operators   30d
+snapscheduler                                    Community Operators   30d
+machine-deletion-remediation                     Community Operators   30d
+multicluster-engine                              Red Hat Operators     30d
+ack-cloudwatch-controller                        Community Operators   30d
+ack-documentdb-controller                        Community Operators   30d
+camel-karavan-operator                           Community Operators   30d
+datadog-operator                                 Community Operators   30d
+edp-keycloak-operator                            Community Operators   30d
+fence-agents-remediation                         Red Hat Operators     30d
+run-once-duration-override-operator              Red Hat Operators     30d
+kernel-module-management                         Red Hat Operators     30d
+ack-bedrockagent-controller                      Community Operators   30d
+percona-xtradb-cluster-operator                  Community Operators   30d
+dapr-kubernetes-operator                         Community Operators   30d
+debezium-operator                                Community Operators   30d
+sonataflow-operator                              Community Operators   30d
+odr-hub-operator                                 Red Hat Operators     30d
+bamoe-kogito-operator                            Red Hat Operators     30d
+openshift-zero-trust-workload-identity-manager   Red Hat Operators     30d
+vertical-pod-autoscaler                          Red Hat Operators     30d
+volsync-product                                  Red Hat Operators     30d
+prometheus                                       Community Operators   30d
+horreum-operator                                 Community Operators   30d
+ack-ssm-controller                               Community Operators   30d
+bamoe-businessautomation-operator                Red Hat Operators     30d
+redhat-oadp-operator                             Red Hat Operators     30d
+node-observability-operator                      Red Hat Operators     30d
+advanced-cluster-management                      Red Hat Operators     30d
+rhdh                                             Red Hat Operators     30d
+application-services-metering-operator           Community Operators   30d
+nexus-operator                                   Community Operators   30d
+hermes-operator                                  Community Operators   30d
+leader-worker-set                                Red Hat Operators     30d
+kueue-operator                                   Red Hat Operators     30d
+mcg-operator                                     Red Hat Operators     30d
+apicast-operator                                 Red Hat Operators     30d
+skupper-operator                                 Red Hat Operators     30d
+cluster-manager                                  Community Operators   30d
+authorino-operator                               Community Operators   30d
+koku-metrics-operator                            Community Operators   30d
+model-validation-operator                        Red Hat Operators     30d
+external-dns-operator                            Red Hat Operators     30d
+oc-mirror                                        Community Operators   30d
+ack-wafv2-controller                             Community Operators   30d
+ack-mwaa-controller                              Community Operators   30d
+gitwebhook-operator                              Community Operators   30d
+tagger                                           Community Operators   30d
+konveyor-operator                                Community Operators   30d
+openshift-qiskit-operator                        Community Operators   30d
+apicurio-registry                                Community Operators   30d
+apicurito                                        Community Operators   30d
+flink-kubernetes-operator                        Community Operators   30d
+nfd                                              Red Hat Operators     30d
+openperouter-operator                            Red Hat Operators     30d
+job-set                                          Red Hat Operators     30d
+istio-workspace-operator                         Community Operators   30d
+ack-kinesis-controller                           Community Operators   30d
+ncn-operator                                     Community Operators   30d
+storage-based-remediation                        Community Operators   30d
+hedvig-operator                                  Community Operators   30d
+odr-volsync-plugin-operator                      Red Hat Operators     30d
+ack-emr-controller                               Community Operators   30d
+ack-acm-controller                               Community Operators   30d
+paperclip-operator                               Community Operators   30d
+camel-monitor-operator                           Community Operators   30d
+azure-service-operator                           Community Operators   30d
+agent-sandbox-operator                           Red Hat Operators     30d
+ack-route53-controller                           Community Operators   30d
+node-maintenance-operator                        Community Operators   30d
+ack-elasticache-controller                       Community Operators   30d
+susql-operator                                   Community Operators   30d
+datatrucker-operator                             Community Operators   30d
+fence-agents-remediation                         Community Operators   30d
+local-storage-operator                           Red Hat Operators     30d
+gitops-primer                                    Community Operators   30d
+ack-apigateway-controller                        Community Operators   30d
+reportportal-operator                            Community Operators   30d
+dynatrace-operator                               Community Operators   30d
+storage-based-remediation                        Red Hat Operators     30d
+ack-dsql-controller                              Community Operators   30d
+headscale-operator                               Community Operators   30d
+eginnovations-operator                           Community Operators   30d
+awss3-operator-registry                          Community Operators   30d
+cass-operator-community                          Community Operators   30d
+camel-k                                          Community Operators   30d
+t8c                                              Community Operators   30d
+servicemeshoperator3                             Red Hat Operators     30d
+ack-ecr-controller                               Community Operators   30d
+ack-recyclebin-controller                        Community Operators   30d
+ack-opensearchserverless-controller              Community Operators   30d
+ack-sqs-controller                               Community Operators   30d
+ibmcloud-operator                                Community Operators   30d
+marin3r                                          Community Operators   30d
+rhpam-kogito-operator                            Red Hat Operators     30d
+openshift-gitops-operator                        Red Hat Operators     30d
+special-resource-operator                        Community Operators   30d
+prometheus-exporter-operator                     Community Operators   30d
+ack-secretsmanager-controller                    Community Operators   30d
+kubernetes-imagepuller-operator                  Community Operators   30d
+patch-operator                                   Community Operators   30d
+3scale-community-operator                        Community Operators   30d
+dpu-network-operator                             Red Hat Operators     30d
+rh-service-binding-operator                      Red Hat Operators     30d
+serverless-operator                              Red Hat Operators     30d
+ack-efs-controller                               Community Operators   30d
+k8boss-operator                                  Community Operators   30d
+ocp-kea-dhcp                                     Community Operators   30d
+must-gather-operator                             Community Operators   30d
+verticadb-operator                               Community Operators   30d
+opentelemetry-operator                           Community Operators   30d
+alvearie-imaging-ingestion                       Community Operators   30d
+clickhouse                                       Community Operators   30d
+k8s-overcommit                                   Community Operators   30d
+gcp-filestore-csi-driver-operator                Red Hat Operators     30d
+airflow-helm-operator                            Community Operators   30d
+sigstore-helm-operator                           Community Operators   30d
+logging-operator                                 Community Operators   30d
+rhtas-operator                                   Red Hat Operators     30d
+openshift-custom-metrics-autoscaler-operator     Red Hat Operators     30d
+security-profiles-operator                       Red Hat Operators     30d
+authorino-operator                               Red Hat Operators     30d
+eventing-kogito                                  Community Operators   30d
+ack-athena-controller                            Community Operators   30d
+oci-ccm-operator                                 Community Operators   30d
+pelorus-operator                                 Community Operators   30d
+netobserv-operator                               Red Hat Operators     30d
+costmanagement-metrics-operator                  Red Hat Operators     30d
+mtv-operator                                     Red Hat Operators     30d
+ack-ec2-controller                               Community Operators   30d
+wandb-operator                                   Community Operators   30d
+beegfs-csi-driver-operator                       Community Operators   30d
+community-trivy-operator                         Community Operators   30d
+hostzero-keycloak-operator                       Community Operators   30d
+mtr-operator                                     Red Hat Operators     30d
+multiarch-tuning-operator                        Red Hat Operators     30d
+bgp-cloud-connector                              Red Hat Operators     30d
+service-registry-operator                        Red Hat Operators     30d
+compliance-operator                              Red Hat Operators     30d
+ack-route53resolver-controller                   Community Operators   30d
+ack-cloudfront-controller                        Community Operators   30d
+sap-hana-express-operator                        Community Operators   30d
+red-hat-hawtio-operator                          Red Hat Operators     30d
+kubernetes-nmstate-operator                      Red Hat Operators     30d
+secrets-store-csi-driver-operator                Red Hat Operators     30d
+openshift-node-upgrade-mutex-operator            Community Operators   30d
+jhipster-online-operator                         Community Operators   30d
+syndesis                                         Community Operators   30d
+mongodb-operator                                 Community Operators   30d
+aerospike-kubernetes-operator                    Community Operators   30d
+multicluster-global-hub-operator-rh              Red Hat Operators     30d
+recipe                                           Red Hat Operators     30d
+dotvirt-operator                                 Community Operators   30d
+rhoas-operator                                   Community Operators   30d
+aqua                                             Community Operators   30d
+ack-sfn-controller                               Community Operators   30d
+cluster-impairment-operator                      Community Operators   30d
+node-healthcheck-operator                        Community Operators   30d
+ack-bedrockagentcorecontrol-controller           Community Operators   30d
+cert-manager                                     Community Operators   30d
+tempo-product                                    Red Hat Operators     30d
+openshift-external-secrets-operator              Red Hat Operators     30d
+lightspeed-operator                              Red Hat Operators     30d
+kollect                                          Community Operators   30d
+redis-operator                                   Community Operators   30d
+loki-operator                                    Community Operators   30d
+arkmq-org-broker-operator                        Community Operators   30d
+opentelemetry-product                            Red Hat Operators     30d
+cryostat-operator                                Red Hat Operators     30d
+file-integrity-operator                          Red Hat Operators     30d
+ansible-automation-platform-operator             Red Hat Operators     30d
+cluster-aas-operator                             Community Operators   30d
+neuvector-community-operator                     Community Operators   30d
+nexus-operator-m88i                              Community Operators   30d
+integrity-shield-operator                        Community Operators   30d
+ansible-cloud-addons-operator                    Red Hat Operators     30d
+microcks                                         Community Operators   30d
+fqdn-egress-operator                             Community Operators   30d
+ack-s3tables-controller                          Community Operators   30d
+egressip-ipam-operator                           Community Operators   30d
+mongodb-atlas-kubernetes                         Community Operators   30d
+cockroachdb                                      Community Operators   30d
+odf-operator                                     Red Hat Operators     30d
+self-node-remediation                            Red Hat Operators     30d
+trustee-operator                                 Red Hat Operators     30d
+ack-codeartifact-controller                      Community Operators   30d
+dns-operator                                     Community Operators   30d
+ack-memorydb-controller                          Community Operators   30d
+tf-controller                                    Community Operators   30d
+observability-operator                           Community Operators   30d
+aws-efs-csi-driver-operator                      Red Hat Operators     30d
+numaresources-operator                           Red Hat Operators     30d
+openshift-cert-manager-operator                  Red Hat Operators     30d
+shiftwise-operator                               Community Operators   30d
+simplyblock-operator                             Community Operators   30d
+seldon-operator                                  Community Operators   30d
+openclaw-operator                                Community Operators   30d
+automotive-infra                                 Community Operators   30d
+volume-expander-operator                         Community Operators   30d
+apicurio-registry-3                              Community Operators   30d
+kairos-operator                                  Community Operators   30d
+external-secrets-operator                        Community Operators   30d
+devspaces                                        Red Hat Operators     30d
+odf-dependencies                                 Red Hat Operators     30d
+resource-locker-operator                         Community Operators   30d
+eclipse-amlen-operator                           Community Operators   30d
+keycloak-operator                                Community Operators   30d
+aws-efs-operator                                 Community Operators   30d
+ack-cognitoidentityprovider-controller           Community Operators   30d
+ack-ecs-controller                               Community Operators   30d
+ibm-security-verify-access-operator              Community Operators   30d
+keepalived-operator                              Community Operators   30d
+jaeger                                           Community Operators   30d
+

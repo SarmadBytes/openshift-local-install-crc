@@ -1,0 +1,29 @@
+# oc get co
+# 2026-12-01T10:42:31
+
+NAME                                       VERSION   AVAILABLE   PROGRESSING   DEGRADED   SINCE   MESSAGE
+authentication                             5.0.0     True        False         False      13m     
+config-operator                            5.0.0     True        False         False      30d     
+console                                    5.0.0     True        False         False      13m     
+control-plane-machine-set                  5.0.0     True        False         False      30d     
+dns                                        5.0.0     True        False         False      30d     
+etcd                                       5.0.0     True        False         False      30d     
+image-registry                             5.0.0     True        False         False      13m     
+ingress                                    5.0.0     True        False         False      30d     
+kube-apiserver                             5.0.0     True        False         False      30d     
+kube-controller-manager                    5.0.0     True        False         False      30d     
+kube-scheduler                             5.0.0     True        False         False      30d     
+kube-storage-version-migrator              5.0.0     True        False         False      13m     
+machine-api                                5.0.0     True        False         False      30d     
+machine-approver                           5.0.0     True        False         False      30d     
+machine-config                             5.0.0     True        False         False      30d     
+marketplace                                5.0.0     True        False         False      30d     
+network                                    5.0.0     True        False         False      30d     
+openshift-apiserver                        5.0.0     True        False         False      13m     
+openshift-controller-manager               5.0.0     True        False         False      13m     
+openshift-samples                          5.0.0     True        False         False      30d     
+operator-lifecycle-manager                 5.0.0     True        False         False      30d     
+operator-lifecycle-manager-catalog         5.0.0     True        False         False      30d     
+operator-lifecycle-manager-packageserver   5.0.0     True        False         False      13m     
+service-ca                                 5.0.0     True        False         False      30d     
+

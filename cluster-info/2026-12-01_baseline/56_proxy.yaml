@@ -1,0 +1,16 @@
+# oc get proxy cluster -o yaml
+# 2026-12-01T10:42:34
+
+apiVersion: config.openshift.io/v1
+kind: Proxy
+metadata:
+  creationTimestamp: "2026-11-01T03:49:06Z"
+  generation: 2
+  name: cluster
+  resourceVersion: "28969"
+  uid: 217756d1-6ec8-4098-9b19-6dcb8e5dc599
+spec:
+  trustedCA:
+    name: ""
+status: {}
+

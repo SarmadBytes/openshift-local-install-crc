@@ -1,0 +1,5 @@
+# oc get subscriptions -A
+# 2026-12-01T10:42:32
+
+No resources found
+

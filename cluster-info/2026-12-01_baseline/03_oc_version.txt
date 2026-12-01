@@ -1,0 +1,8 @@
+# oc version
+# 2026-12-01T10:42:29
+
+Client Version: 5.0.0
+Kustomize Version: v5.8.1
+Server Version: 5.0.0
+Kubernetes Version: v1.36.5
+

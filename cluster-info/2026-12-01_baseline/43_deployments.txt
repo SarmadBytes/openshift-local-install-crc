@@ -1,0 +1,48 @@
+# oc get deploy -A
+# 2026-12-01T10:42:32
+
+NAMESPACE                                          NAME                                     READY   UP-TO-DATE   AVAILABLE   AGE
+openshift-apiserver-operator                       openshift-apiserver-operator             1/1     1            1           30d
+openshift-apiserver                                apiserver                                1/1     1            1           30d
+openshift-authentication-operator                  authentication-operator                  1/1     1            1           30d
+openshift-authentication                           oauth-openshift                          1/1     1            1           30d
+openshift-cluster-machine-approver                 machine-approver                         1/1     1            1           30d
+openshift-cluster-samples-operator                 cluster-samples-operator                 1/1     1            1           30d
+openshift-cluster-version                          cluster-version-operator                 1/1     1            1           30d
+openshift-config-operator                          openshift-config-operator                1/1     1            1           30d
+openshift-console-operator                         console-operator                         1/1     1            1           30d
+openshift-console                                  console                                  1/1     1            1           30d
+openshift-console                                  downloads                                1/1     1            1           30d
+openshift-controller-manager-operator              openshift-controller-manager-operator    1/1     1            1           30d
+openshift-controller-manager                       controller-manager                       1/1     1            1           30d
+openshift-dns-operator                             dns-operator                             1/1     1            1           30d
+openshift-etcd-operator                            etcd-operator                            1/1     1            1           30d
+openshift-image-registry                           cluster-image-registry-operator          1/1     1            1           30d
+openshift-image-registry                           image-registry                           1/1     1            1           29d
+openshift-ingress-operator                         ingress-operator                         1/1     1            1           30d
+openshift-ingress                                  router-default                           1/1     1            1           30d
+openshift-ingress                                  routes-controller                        1/1     1            1           14m
+openshift-kube-apiserver-operator                  kube-apiserver-operator                  1/1     1            1           30d
+openshift-kube-controller-manager-operator         kube-controller-manager-operator         1/1     1            1           30d
+openshift-kube-scheduler-operator                  openshift-kube-scheduler-operator        1/1     1            1           30d
+openshift-kube-storage-version-migrator-operator   kube-storage-version-migrator-operator   1/1     1            1           30d
+openshift-kube-storage-version-migrator            migrator                                 1/1     1            1           30d
+openshift-machine-api                              control-plane-machine-set-operator       1/1     1            1           30d
+openshift-machine-api                              machine-api-operator                     1/1     1            1           30d
+openshift-machine-config-operator                  machine-config-controller                1/1     1            1           30d
+openshift-machine-config-operator                  machine-config-operator                  1/1     1            1           30d
+openshift-marketplace                              marketplace-operator                     1/1     1            1           30d
+openshift-multus                                   multus-admission-controller              1/1     1            1           30d
+openshift-network-console                          networking-console-plugin                1/1     1            1           30d
+openshift-network-diagnostics                      network-check-source                     1/1     1            1           30d
+openshift-network-operator                         network-operator                         1/1     1            1           30d
+openshift-oauth-apiserver                          apiserver                                1/1     1            1           30d
+openshift-operator-lifecycle-manager               catalog-operator                         1/1     1            1           30d
+openshift-operator-lifecycle-manager               olm-operator                             1/1     1            1           30d
+openshift-operator-lifecycle-manager               package-server-manager                   1/1     1            1           30d
+openshift-operator-lifecycle-manager               packageserver                            1/1     1            1           30d
+openshift-ovn-kubernetes                           ovnkube-control-plane                    1/1     1            1           30d
+openshift-route-controller-manager                 route-controller-manager                 1/1     1            1           30d
+openshift-service-ca-operator                      service-ca-operator                      1/1     1            1           30d
+openshift-service-ca                               service-ca                               1/1     1            1           30d
+

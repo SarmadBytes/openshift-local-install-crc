@@ -1,0 +1,25 @@
+# oc get apiserver cluster -o yaml
+# 2026-12-01T10:42:36
+
+apiVersion: config.openshift.io/v1
+kind: APIServer
+metadata:
+  annotations:
+    include.release.openshift.io/ibm-cloud-managed: "true"
+    include.release.openshift.io/self-managed-high-availability: "true"
+    oauth-apiserver.openshift.io/secure-token-storage: "true"
+    release.openshift.io/create-only: "true"
+  creationTimestamp: "2026-11-01T03:49:34Z"
+  generation: 1
+  name: cluster
+  ownerReferences:
+  - apiVersion: config.openshift.io/v1
+    kind: ClusterVersion
+    name: version
+    uid: ddfc6f9a-a763-4a67-a25f-e1c2a68ca08f
+  resourceVersion: "793"
+  uid: 11da524f-752f-4be5-98f6-b3ccd81d8187
+spec:
+  audit:
+    profile: Default
+

@@ -1,0 +1,153 @@
+# oc get clusterversion version -o yaml
+# 2026-12-01T10:42:29
+
+apiVersion: config.openshift.io/v1
+kind: ClusterVersion
+metadata:
+  creationTimestamp: "2026-11-01T03:49:10Z"
+  generation: 5
+  name: version
+  resourceVersion: "45815"
+  uid: ddfc6f9a-a763-4a67-a25f-e1c2a68ca08f
+spec:
+  capabilities:
+    additionalEnabledCapabilities:
+    - openshift-samples
+    - marketplace
+    - Console
+    - MachineAPI
+    - ImageRegistry
+    - DeploymentConfig
+    - Build
+    - OperatorLifecycleManager
+    - Ingress
+    baselineCapabilitySet: None
+  channel: stable-5.0
+  clusterID: c67f9ecd-1683-43b7-bce6-3b589dfa40fd
+  overrides:
+  - group: apps
+    kind: Deployment
+    name: cluster-monitoring-operator
+    namespace: openshift-monitoring
+    unmanaged: true
+  - group: config.openshift.io
+    kind: ClusterOperator
+    name: monitoring
+    namespace: ""
+    unmanaged: true
+  - group: apps
+    kind: Deployment
+    name: cloud-credential-operator
+    namespace: openshift-cloud-credential-operator
+    unmanaged: true
+  - group: config.openshift.io
+    kind: ClusterOperator
+    name: cloud-credential
+    namespace: ""
+    unmanaged: true
+  - group: apps
+    kind: Deployment
+    name: cluster-autoscaler-operator
+    namespace: openshift-machine-api
+    unmanaged: true
+  - group: config.openshift.io
+    kind: ClusterOperator
+    name: cluster-autoscaler
+    namespace: ""
+    unmanaged: true
+  - group: apps
+    kind: Deployment
+    name: cluster-cloud-controller-manager-operator
+    namespace: openshift-cloud-controller-manager-operator
+    unmanaged: true
+  - group: config.openshift.io
+    kind: ClusterOperator
+    name: cloud-controller-manager
+    namespace: ""
+    unmanaged: true
+status:
+  availableUpdates:
+  - channels:
+    - candidate-5.0
+    - candidate-5.1
+    - fast-5.0
+    - stable-5.0
+    image: quay.io/openshift-release-dev/ocp-release@sha256:a43b861d912fad275f7c1c76cae38c2b5a33f4f1245807b376fe59707d3ef98a
+    url: https://access.redhat.com/errata/RHSA-2026:94538
+    version: 5.0.1
+  capabilities:
+    enabledCapabilities:
+    - Build
+    - Console
+    - DeploymentConfig
+    - ImageRegistry
+    - Ingress
+    - MachineAPI
+    - OperatorLifecycleManager
+    - marketplace
+    - openshift-samples
+    knownCapabilities:
+    - Build
+    - CSISnapshot
+    - CloudControllerManager
+    - CloudCredential
+    - Console
+    - DeploymentConfig
+    - ImageRegistry
+    - Ingress
+    - Insights
+    - MachineAPI
+    - NodeTuning
+    - OperatorLifecycleManager
+    - OperatorLifecycleManagerV1
+    - Storage
+    - baremetal
+    - marketplace
+    - openshift-samples
+  conditions:
+  - lastTransitionTime: "2026-12-01T05:28:31Z"
+    status: "True"
+    type: RetrievedUpdates
+  - lastTransitionTime: "2026-11-01T03:49:33Z"
+    message: Disabling ownership via cluster version overrides prevents updates between
+      minor or major versions. Please remove overrides before requesting a minor or
+      major version update.
+    reason: ClusterVersionOverrides
+    status: "False"
+    type: Upgradeable
+  - lastTransitionTime: "2026-11-01T03:49:33Z"
+    message: Capabilities match configured spec
+    reason: AsExpected
+    status: "False"
+    type: ImplicitlyEnabledCapabilities
+  - lastTransitionTime: "2026-11-01T03:49:33Z"
+    message: Payload loaded version="5.0.0" image="quay.io/crcont/ocp-release@sha256:9caa834080035fdeff443c86d5dd6a2ca68d4618bdcfa11bbaa0eae530713f99"
+      architecture="amd64"
+    reason: PayloadLoaded
+    status: "True"
+    type: ReleaseAccepted
+  - lastTransitionTime: "2026-11-01T04:29:05Z"
+    message: Done applying 5.0.0
+    status: "True"
+    type: Available
+  - lastTransitionTime: "2026-12-01T05:30:46Z"
+    status: "False"
+    type: Failing
+  - lastTransitionTime: "2026-11-02T05:09:45Z"
+    message: Cluster version is 5.0.0
+    status: "False"
+    type: Progressing
+  desired:
+    image: quay.io/crcont/ocp-release@sha256:9caa834080035fdeff443c86d5dd6a2ca68d4618bdcfa11bbaa0eae530713f99
+    url: https://access.redhat.com/errata/RHEA-2026:4893
+    version: 5.0.0
+  history:
+  - completionTime: "2026-11-01T04:29:05Z"
+    image: quay.io/crcont/ocp-release@sha256:9caa834080035fdeff443c86d5dd6a2ca68d4618bdcfa11bbaa0eae530713f99
+    startedTime: "2026-11-01T03:49:33Z"
+    state: Completed
+    verified: false
+    version: 5.0.0
+  observedGeneration: 5
+  versionHash: 8VwB8bS0goc=
+

@@ -1,0 +1,29 @@
+# oc get machineconfig
+# 2026-12-01T10:42:31
+
+NAME                                               GENERATEDBYCONTROLLER                      IGNITIONVERSION   AGE
+00-master                                          e37b109010d1c5664b8f651733b35b538eb9cf01   3.5.0             30d
+00-worker                                          e37b109010d1c5664b8f651733b35b538eb9cf01   3.5.0             30d
+01-master-container-runtime                        e37b109010d1c5664b8f651733b35b538eb9cf01   3.5.0             30d
+01-master-kubelet                                  e37b109010d1c5664b8f651733b35b538eb9cf01   3.5.0             30d
+01-worker-container-runtime                        e37b109010d1c5664b8f651733b35b538eb9cf01   3.5.0             30d
+01-worker-kubelet                                  e37b109010d1c5664b8f651733b35b538eb9cf01   3.5.0             30d
+97-master-generated-credentialproviderconfig       e37b109010d1c5664b8f651733b35b538eb9cf01   3.5.0             30d
+97-master-generated-kubelet                        e37b109010d1c5664b8f651733b35b538eb9cf01   3.5.0             30d
+97-worker-generated-credentialproviderconfig       e37b109010d1c5664b8f651733b35b538eb9cf01   3.5.0             30d
+97-worker-generated-kubelet                        e37b109010d1c5664b8f651733b35b538eb9cf01   3.5.0             30d
+98-master-generated-kubelet                        e37b109010d1c5664b8f651733b35b538eb9cf01   3.5.0             30d
+98-worker-generated-kubelet                        e37b109010d1c5664b8f651733b35b538eb9cf01   3.5.0             30d
+99-enable-transient-ro                                                                        3.2.0             30d
+99-master-generated-registries                     e37b109010d1c5664b8f651733b35b538eb9cf01   3.5.0             30d
+99-master-ssh                                                                                 3.2.0             30d
+99-node-sizing-for-crc                                                                        3.2.0             30d
+99-openshift-machineconfig-master-console                                                                       30d
+99-openshift-machineconfig-master-dummy-networks                                              3.2.0             30d
+99-worker-generated-registries                     e37b109010d1c5664b8f651733b35b538eb9cf01   3.5.0             30d
+99-worker-ssh                                                                                 3.2.0             30d
+rendered-master-29b73da405017a111a1563175c1e8fb3   e37b109010d1c5664b8f651733b35b538eb9cf01   3.5.0             29d
+rendered-master-5b2a5c5762a497bb5f5c4849d2b198e6   e37b109010d1c5664b8f651733b35b538eb9cf01   3.5.0             13m
+rendered-worker-3b656094a80c0cbe337af55398b353e8   e37b109010d1c5664b8f651733b35b538eb9cf01   3.5.0             29d
+rendered-worker-b72088f8ad117ca70d26bf0ccf31c78f   e37b109010d1c5664b8f651733b35b538eb9cf01   3.5.0             13m
+

@@ -1,0 +1,13 @@
+# oc whoami; oc whoami --show-server; oc whoami --show-console; oc config get-contexts
+# 2026-12-01T10:42:29
+
+kubeadmin
+https://api.crc.testing:6443
+https://console-openshift-console.apps-crc.testing
+CURRENT   NAME                                     CLUSTER                AUTHINFO                         NAMESPACE
+          crc-admin                                api-crc-testing:6443   kubeadmin/api-crc-testing:6443   default
+          crc-developer                            api-crc-testing:6443   developer/api-crc-testing:6443   
+*         default/api-crc-testing:6443/kubeadmin   api-crc-testing:6443   kubeadmin/api-crc-testing:6443   default
+          docker-desktop                           docker-desktop         docker-desktop                   
+          lens-agents                              lens-agents            lens-agents                      default
+

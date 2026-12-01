@@ -1,0 +1,5 @@
+# Unredacted logs and local-only files — never publish
+raw/
+*.pull-secret*
+pull-secret*.txt
+kubeconfig*

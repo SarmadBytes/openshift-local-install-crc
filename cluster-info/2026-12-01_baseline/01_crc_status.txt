@@ -1,0 +1,10 @@
+# crc status
+# 2026-12-01T10:42:27
+
+CRC VM:          Running
+OpenShift:       Running (v5.0.0)
+RAM Usage:       7.496GB of 10.94GB
+Disk Usage:      25.1GB of 32.68GB (Inside the CRC VM)
+Cache Usage:     28.26GB
+Cache Directory: C:\Users\<user>\.crc\cache
+

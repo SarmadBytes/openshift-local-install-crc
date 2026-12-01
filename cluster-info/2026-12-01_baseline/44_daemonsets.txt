@@ -1,0 +1,19 @@
+# oc get ds -A
+# 2026-12-01T10:42:32
+
+NAMESPACE                           NAME                            DESIRED   CURRENT   READY   UP-TO-DATE   AVAILABLE   NODE SELECTOR                                                 AGE
+hostpath-provisioner                csi-hostpathplugin              1         1         1       1            1           <none>                                                        29d
+openshift-dns                       dns-default                     1         1         1       1            1           kubernetes.io/os=linux                                        30d
+openshift-dns                       node-resolver                   1         1         1       1            1           kubernetes.io/os=linux                                        30d
+openshift-image-registry            node-ca                         1         1         1       1            1           kubernetes.io/os=linux                                        30d
+openshift-ingress-canary            ingress-canary                  1         1         1       1            1           kubernetes.io/os=linux                                        30d
+openshift-machine-config-operator   machine-config-daemon           1         1         1       1            1           kubernetes.io/os=linux                                        30d
+openshift-machine-config-operator   machine-config-server           1         1         1       1            1           node-role.kubernetes.io/master=                               30d
+openshift-multus                    multus                          1         1         1       1            1           kubernetes.io/os=linux                                        30d
+openshift-multus                    multus-additional-cni-plugins   1         1         1       1            1           kubernetes.io/os=linux                                        30d
+openshift-multus                    network-metrics-daemon          1         1         1       1            1           kubernetes.io/os=linux                                        30d
+openshift-network-diagnostics       network-check-target            1         1         1       1            1           kubernetes.io/os=linux                                        30d
+openshift-network-node-identity     network-node-identity           1         1         1       1            1           beta.kubernetes.io/os=linux,node-role.kubernetes.io/master=   30d
+openshift-network-operator          iptables-alerter                1         1         1       1            1           kubernetes.io/os=linux                                        30d
+openshift-ovn-kubernetes            ovnkube-node                    1         1         1       1            1           kubernetes.io/os=linux                                        30d
+

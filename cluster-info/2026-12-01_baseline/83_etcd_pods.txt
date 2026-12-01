@@ -1,0 +1,6 @@
+# oc get pods -n openshift-etcd -o wide
+# 2026-12-01T10:42:37
+
+NAME       READY   STATUS    RESTARTS   AGE   IP               NODE   NOMINATED NODE   READINESS GATES
+etcd-crc   5/5     Running   0          14m   192.168.126.11   crc    <none>           <none>
+

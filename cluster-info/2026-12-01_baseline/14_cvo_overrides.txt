@@ -1,0 +1,12 @@
+# oc get clusterversion version -o jsonpath='{range .spec.overrides[*]}{.kind}/{.namespace}/{.name}={.unmanaged}{"\n"}{end}'
+# 2026-12-01T10:43:02
+
+Deployment/openshift-monitoring/cluster-monitoring-operator=true
+ClusterOperator//monitoring=true
+Deployment/openshift-cloud-credential-operator/cloud-credential-operator=true
+ClusterOperator//cloud-credential=true
+Deployment/openshift-machine-api/cluster-autoscaler-operator=true
+ClusterOperator//cluster-autoscaler=true
+Deployment/openshift-cloud-controller-manager-operator/cluster-cloud-controller-manager-operator=true
+ClusterOperator//cloud-controller-manager=true
+

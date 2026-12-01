@@ -1,0 +1,6 @@
+# oc get csidriver
+# 2026-12-01T10:42:35
+
+NAME                               ATTACHREQUIRED   PODINFOONMOUNT   STORAGECAPACITY   TOKENREQUESTS   REQUIRESREPUBLISH   MODES        AGE
+kubevirt.io.hostpath-provisioner   false            true             false             <unset>         false               Persistent   29d
+

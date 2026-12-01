@@ -1,0 +1,8 @@
+# oc get catalogsource -n openshift-marketplace -o wide
+# 2026-12-01T10:42:31
+
+NAME                  DISPLAY               TYPE   PUBLISHER   AGE
+certified-operators   Certified Operators   grpc   Red Hat     30d
+community-operators   Community Operators   grpc   Red Hat     30d
+redhat-operators      Red Hat Operators     grpc   Red Hat     30d
+

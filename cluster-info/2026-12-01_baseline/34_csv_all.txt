@@ -1,0 +1,6 @@
+# oc get csv -A
+# 2026-12-01T10:42:31
+
+NAMESPACE                              NAME            DISPLAY          VERSION          RELEASE   REPLACES   PHASE
+openshift-operator-lifecycle-manager   packageserver   Package Server   0.0.1-snapshot                        Succeeded
+

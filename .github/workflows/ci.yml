@@ -1,0 +1,29 @@
+name: ci
+on:
+  push:
+  pull_request:
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: PowerShell scripts parse
+        shell: pwsh
+        run: |
+          $bad = 0
+          Get-ChildItem scripts -Filter *.ps1 | ForEach-Object {
+            $errs = $null
+            [System.Management.Automation.Language.Parser]::ParseFile($_.FullName, [ref]$null, [ref]$errs) | Out-Null
+            if ($errs) { $errs | ForEach-Object { Write-Host "::error file=$($_.Extent.File),line=$($_.Extent.StartLineNumber)::$($_.Message)" }; $bad++ }
+            else { Write-Host "OK $($_.Name)" }
+          }
+          if ($bad) { exit 1 }
+
+      - name: No secrets committed
+        run: |
+          if grep -rInE '"auths"|-----BEGIN [A-Z ]*PRIVATE KEY-----|-----BEGIN CERTIFICATE-----|X-Amz-Signature=[0-9a-f]{8}|cloud\.openshift\.com.*auth' --exclude-dir=.git --exclude-dir=.github . ; then
+            echo "::error::possible secret found"; exit 1
+          fi
+          echo "no secrets found"

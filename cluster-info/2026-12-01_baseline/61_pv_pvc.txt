@@ -1,0 +1,8 @@
+# oc get pv; oc get pvc -A
+# 2026-12-01T10:42:35
+
+NAME                                       CAPACITY   ACCESS MODES   RECLAIM POLICY   STATUS   CLAIM                                                 STORAGECLASS                   VOLUMEATTRIBUTESCLASS   REASON   AGE
+pvc-43ae11f5-79fe-45cd-aac8-0a05eec1ee9c   30Gi       RWX            Retain           Bound    openshift-image-registry/crc-image-registry-storage   crc-csi-hostpath-provisioner   <unset>                          29d
+NAMESPACE                  NAME                         STATUS   VOLUME                                     CAPACITY   ACCESS MODES   STORAGECLASS                   VOLUMEATTRIBUTESCLASS   AGE
+openshift-image-registry   crc-image-registry-storage   Bound    pvc-43ae11f5-79fe-45cd-aac8-0a05eec1ee9c   30Gi       RWX            crc-csi-hostpath-provisioner   <unset>                 29d
+

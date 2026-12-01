@@ -1,0 +1,5 @@
+# oc get clusterversion version -o jsonpath="{.status.capabilities}"
+# 2026-12-01T10:42:30
+
+{"enabledCapabilities":["Build","Console","DeploymentConfig","ImageRegistry","Ingress","MachineAPI","OperatorLifecycleManager","marketplace","openshift-samples"],"knownCapabilities":["Build","CSISnapshot","CloudControllerManager","CloudCredential","Console","DeploymentConfig","ImageRegistry","Ingress","Insights","MachineAPI","NodeTuning","OperatorLifecycleManager","OperatorLifecycleManagerV1","Storage","baremetal","marketplace","openshift-samples"]}
+

@@ -1,0 +1,76 @@
+# oc get network.operator cluster -o yaml
+# 2026-12-01T10:42:34
+
+apiVersion: operator.openshift.io/v1
+kind: Network
+metadata:
+  creationTimestamp: "2026-11-01T03:49:44Z"
+  generation: 3
+  name: cluster
+  resourceVersion: "11789"
+  uid: b57a5f08-8fb1-45f6-b223-12319e4a54ca
+spec:
+  clusterNetwork:
+  - cidr: 10.217.0.0/22
+    hostPrefix: 23
+  defaultNetwork:
+    openshiftSDNConfig:
+      mode: ""
+      mtu: 1400
+    ovnKubernetesConfig:
+      egressIPConfig: {}
+      gatewayConfig:
+        ipv4: {}
+        ipv6: {}
+        routingViaHost: false
+      genevePort: 6081
+      ipsecConfig:
+        mode: Disabled
+      mtu: 1400
+      policyAuditConfig:
+        destination: "null"
+        maxFileSize: 50
+        maxLogFiles: 5
+        rateLimit: 20
+        syslogFacility: local0
+    type: OVNKubernetes
+  deployKubeProxy: false
+  disableMultiNetwork: false
+  disableNetworkDiagnostics: false
+  logLevel: Normal
+  managementState: Managed
+  observedConfig: null
+  operatorLogLevel: Normal
+  serviceNetwork:
+  - 10.217.4.0/23
+  unsupportedConfigOverrides: null
+  useMultiNetworkPolicy: false
+status:
+  conditions:
+  - lastTransitionTime: "2026-11-01T03:55:05Z"
+    message: Unsupported management state "" for cluster-network-operator operator
+    reason: Unknown
+    status: "False"
+    type: ManagementStateDegraded
+  - lastTransitionTime: "2026-11-01T03:54:51Z"
+    message: ""
+    reason: ""
+    status: "False"
+    type: Degraded
+  - lastTransitionTime: "2026-11-01T03:54:51Z"
+    message: ""
+    reason: ""
+    status: "True"
+    type: Upgradeable
+  - lastTransitionTime: "2026-11-01T04:10:39Z"
+    message: ""
+    reason: ""
+    status: "False"
+    type: Progressing
+  - lastTransitionTime: "2026-11-01T03:56:36Z"
+    message: ""
+    reason: ""
+    status: "True"
+    type: Available
+  version: 5.0.0
+

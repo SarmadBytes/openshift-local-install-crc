@@ -1,0 +1,5 @@
+# crc config view
+# 2026-12-01T10:42:29
+
+- consent-telemetry                     : yes
+

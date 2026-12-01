@@ -1,0 +1,19 @@
+# oc describe node crc | Select-String -Pattern "Allocated resources" -Context 0,12
+# 2026-12-01T10:42:33
+
+
+> Allocated resources:
+    (Total limits may be over 100 percent, i.e., overcommitted.)
+    Resource           Requests      Limits
+    --------           --------      ------
+    cpu                2306m (60%)   10m (0%)
+    memory             9496Mi (95%)  0 (0%)
+    ephemeral-storage  0 (0%)        0 (0%)
+    hugepages-1Gi      0 (0%)        0 (0%)
+    hugepages-2Mi      0 (0%)        0 (0%)
+  Events:
+    Type     Reason                Age                From               Message
+    ----     ------                ----               ----               -------
+    Normal   RegisteredNode        30d                node-controller    Node crc event: Registered Node crc in Controller
+
+

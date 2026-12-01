@@ -1,0 +1,7 @@
+# oc get pods -A --field-selector=status.phase!=Running,status.phase!=Succeeded
+# 2026-12-01T10:42:33
+
+NAMESPACE               NAME                        READY   STATUS            RESTARTS   AGE
+openshift-marketplace   certified-operators-xm2bl   0/1     PodInitializing   0          13m
+openshift-marketplace   community-operators-4g7hm   0/1     PodInitializing   0          13m
+

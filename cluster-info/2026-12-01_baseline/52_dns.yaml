@@ -1,0 +1,67 @@
+# oc get dns.config cluster -o yaml; oc get dns.operator default -o yaml
+# 2026-12-01T10:42:34
+
+apiVersion: config.openshift.io/v1
+kind: DNS
+metadata:
+  creationTimestamp: "2026-11-01T03:49:03Z"
+  generation: 1
+  name: cluster
+  resourceVersion: "539"
+  uid: 2e5083bd-14b3-4ad6-b336-5e005f9efbf9
+spec:
+  baseDomain: crc.testing
+  platform:
+    type: ""
+status: {}
+apiVersion: operator.openshift.io/v1
+kind: DNS
+metadata:
+  creationTimestamp: "2026-11-01T03:56:55Z"
+  finalizers:
+  - dns.operator.openshift.io/dns-controller
+  generation: 1
+  name: default
+  resourceVersion: "8164"
+  uid: ad514e5b-e3c7-445d-b639-a660b310a934
+spec:
+  cache:
+    negativeTTL: 0s
+    positiveTTL: 0s
+  logLevel: Normal
+  nodePlacement: {}
+  operatorLogLevel: Normal
+  upstreamResolvers:
+    policy: Sequential
+    protocolStrategy: ""
+    transportConfig: {}
+    upstreams:
+    - port: 53
+      type: SystemResolvConf
+status:
+  clusterDomain: cluster.local
+  clusterIP: 10.217.4.10
+  conditions:
+  - lastTransitionTime: "2026-11-01T04:05:13Z"
+    message: All DNS and node-resolver pods are updated, and the DNS service has a
+      cluster IP address.
+    reason: AsExpected
+    status: "False"
+    type: Progressing
+  - lastTransitionTime: "2026-11-01T04:05:13Z"
+    message: The DNS daemonset has available pods, and the DNS service has a cluster
+      IP address.
+    reason: AsExpected
+    status: "True"
+    type: Available
+  - lastTransitionTime: "2026-11-01T04:05:13Z"
+    message: DNS Operator can be upgraded
+    reason: AsExpected
+    status: "True"
+    type: Upgradeable
+  - lastTransitionTime: "2026-11-01T04:05:13Z"
+    message: Enough DNS pods are available, and the DNS service has a cluster IP address.
+    reason: AsExpected
+    status: "False"
+    type: Degraded
+

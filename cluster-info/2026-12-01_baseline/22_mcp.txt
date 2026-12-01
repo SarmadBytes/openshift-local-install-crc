@@ -1,0 +1,7 @@
+# oc get mcp
+# 2026-12-01T10:42:30
+
+NAME     CONFIG                                             UPDATED   UPDATING   DEGRADED   MACHINECOUNT   READYMACHINECOUNT   UPDATEDMACHINECOUNT   DEGRADEDMACHINECOUNT   AGE
+master   rendered-master-5b2a5c5762a497bb5f5c4849d2b198e6   True      False      False      1              1                   1                     0                      30d
+worker   rendered-worker-b72088f8ad117ca70d26bf0ccf31c78f   True      False      False      0              0                   0                     0                      30d
+

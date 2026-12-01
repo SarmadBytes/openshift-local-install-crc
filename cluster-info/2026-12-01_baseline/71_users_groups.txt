@@ -1,0 +1,10 @@
+# oc get users; oc get groups; oc get identities
+# 2026-12-01T10:42:36
+
+NAME        UID                                    FULL NAME   IDENTITIES
+developer   f9763c0d-8f8a-45a3-90ce-8fc5f9dd0607               developer:developer
+kubeadmin   f6ea54bb-bf17-42b4-8905-d8afa7eab5f8               developer:kubeadmin
+NAME                  IDP NAME    IDP USER NAME   USER NAME   USER UID
+developer:developer   developer   developer       developer   f9763c0d-8f8a-45a3-90ce-8fc5f9dd0607
+developer:kubeadmin   developer   kubeadmin       kubeadmin   f6ea54bb-bf17-42b4-8905-d8afa7eab5f8
+

@@ -1,0 +1,10 @@
+# oc get routes -A
+# 2026-12-01T10:42:34
+
+NAMESPACE                  NAME              HOST/PORT                                                 PATH   SERVICES          PORT    TERMINATION            WILDCARD
+openshift-authentication   oauth-openshift   oauth-openshift.apps-crc.testing                                 oauth-openshift   6443    passthrough/Redirect   None
+openshift-console          console           console-openshift-console.apps-crc.testing                       console           https   reencrypt/Redirect     None
+openshift-console          downloads         downloads-openshift-console.apps-crc.testing                     downloads         http    edge/Redirect          None
+openshift-image-registry   default-route     default-route-openshift-image-registry.apps-crc.testing          image-registry    <all>   reencrypt              None
+openshift-ingress-canary   canary            canary-openshift-ingress-canary.apps-crc.testing                 ingress-canary    8443    passthrough/Redirect   None
+

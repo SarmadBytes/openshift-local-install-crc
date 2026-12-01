@@ -1,0 +1,40 @@
+# oc get network.config cluster -o yaml
+# 2026-12-01T10:42:33
+
+apiVersion: config.openshift.io/v1
+kind: Network
+metadata:
+  creationTimestamp: "2026-11-01T03:49:05Z"
+  generation: 7
+  name: cluster
+  resourceVersion: "42813"
+  uid: a1b7324d-95cc-45dd-950c-269c918aa47c
+spec:
+  clusterNetwork:
+  - cidr: 10.217.0.0/22
+    hostPrefix: 23
+  externalIP:
+    policy: {}
+  networkDiagnostics:
+    mode: ""
+    sourcePlacement: {}
+    targetPlacement: {}
+  networkType: OVNKubernetes
+  serviceNetwork:
+  - 10.217.4.0/23
+status:
+  clusterNetwork:
+  - cidr: 10.217.0.0/22
+    hostPrefix: 23
+  clusterNetworkMTU: 1400
+  conditions:
+  - lastTransitionTime: "2026-12-01T05:28:21Z"
+    message: ""
+    observedGeneration: 0
+    reason: AsExpected
+    status: "True"
+    type: NetworkDiagnosticsAvailable
+  networkType: OVNKubernetes
+  serviceNetwork:
+  - 10.217.4.0/23
+

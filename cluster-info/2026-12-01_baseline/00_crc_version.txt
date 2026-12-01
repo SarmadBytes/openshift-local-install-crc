@@ -1,0 +1,7 @@
+# crc version
+# 2026-12-01T10:42:25
+
+CRC version: 2.65.0+
+OpenShift version: 5.0.0
+MicroShift version: 5.0.0
+
